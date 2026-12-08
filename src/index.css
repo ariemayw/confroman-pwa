@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.board-cell {
+  transition: background-color 0.14s ease, transform 0.1s ease;
+  cursor: pointer;
+  user-select: none;
+}
+.board-cell:hover {
+  background-color: rgba(35, 78, 210, 0.09);
+}
+.threat-col {
+  background-color: #fffbeb;
+}
+.threat-col:hover {
+  background-color: #fef3c7;
+}
+.present-col {
+  background-color: #f0fdfa;
+}
+.present-col:hover {
+  background-color: #ccfbf1;
+}
+
+@media print {
+  body { background: #ffffff !important; color: #000000 !important; }
+  .no-print { display: none !important; }
+  #report-printable { box-shadow: none !important; border: none !important; padding: 0 !important; }
+  .print-break-before { page-break-before: always; break-before: page; }
+  .print-avoid-break { page-break-inside: avoid; break-inside: avoid; }
+}
